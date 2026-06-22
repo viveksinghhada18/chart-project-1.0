@@ -1,6 +1,16 @@
 body{
     background-color: rgb(221, 227, 228);
 }
+h1{
+    color: rgb(43, 98, 146);
+    text-align: center;
+}
+.csv{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 20px;
+}
 .chartcontainer {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
