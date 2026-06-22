@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 style="color: rgb(43, 98, 146);">Temperature Data Viewer</h1>
+        <div class="csv">
+            <span id="status">Please Upload...</span>
+            <label for="csvFile" class="btn"> 📁 Choose File</label>
+            <input type="file" id="csvFile" accept=".csv" hidden>
+        </div>
+    <br><br>
+    <div class="chartcontainer">
+    <div class="chart"><canvas id="myChart0" ></canvas></div>
+    <div class="chart"><canvas id="myChart1" ></canvas></div>
+    <div class="chart"><canvas id="myChart2" ></canvas></div>
+    <div class="chart"><canvas id="myChart3" ></canvas></div>
+    <div class="chart"><canvas id="myChart4" ></canvas></div>
+    <div class="chart"><canvas id="myChart5" ></canvas></div>
+    <div class="chart"><canvas id="myChart6" ></canvas></div>
+    <div class="chart"><canvas id="myChart7" ></canvas></div>
+    <div class="chart"><canvas id="myChart8" ></canvas></div>
+    <div class="chart"><canvas id="myChart9" ></canvas></div>
+    <div class="chart"><canvas id="myChart10" ></canvas></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

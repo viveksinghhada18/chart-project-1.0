@@ -1,0 +1,35 @@
+body{
+    background-color: rgb(221, 227, 228);
+}
+.chartcontainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.chart {
+    height: 300px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.chart canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: linear-gradient(45deg, black, transparent);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#status {
+    font-size: 20px;
+    color: #0e4a5c;
+}
